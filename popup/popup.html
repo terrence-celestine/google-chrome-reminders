@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Task Reminders</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <h1>Task Reminders</h1>
+
+  <form id="task-form">
+    <input type="text" id="title-input" placeholder="Task title" maxlength="60" required />
+    <input type="datetime-local" id="due-input" required />
+    <label class="checkbox-label">
+      <input type="checkbox" id="repeat-input" />
+      Repeat daily
+    </label>
+    <button type="submit" id="submit-btn">Add</button>
+    <button type="button" id="cancel-btn" hidden>Cancel</button>
+  </form>
+
+  <p id="error-msg" class="error" hidden></p>
+
+  <button type="button" id="test-notification-btn" class="test-btn">Send test notification</button>
+
+  <ul id="task-list"></ul>
+  <p id="empty-msg" class="empty" hidden>No upcoming tasks.</p>
+
+  <script src="popup.js"></script>
+</body>
+</html>
